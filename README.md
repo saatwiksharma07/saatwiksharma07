@@ -1,162 +1,123 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Saatwik Sharma" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Saatwik Sharma — AI and software engineering" />
 
 # Saatwik Sharma
 
-### AI/ML • Full-Stack Development • Software Engineering
+### AI • Software Engineering • Full-Stack Development
 
-**I build practical products, experiment with AI, and turn ideas into working software.**
+**I build useful software, explore AI systems, and turn ideas into real products.**
 
-AI Engineering • Full-Stack • LLMs • UI/UX • Java • Python • JavaScript
-
-<a href="https://github.com/saatwiksharma07"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/saatwik-sharma-3039723a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/saatwiksharma07?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0f766e?style=for-the-badge&logo=github&logoColor=white" /></a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saatwiksharma07)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saatwik-sharma-3039723a/)
+[![Repositories](https://img.shields.io/badge/Explore_Projects-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saatwiksharma07?tab=repositories)
 
 </div>
 
 ---
 
-<div align="center">
+## About
 
-## ⚡ What I Do
+I'm a Computer Science student interested in **AI/ML, software engineering, and product development**. I enjoy taking an idea from an early prototype through implementation, iteration, and documentation.
 
-**Build • Learn • Experiment • Ship**
+- Building desktop and web applications.
+- Exploring machine learning and large language model fundamentals.
+- Practising Java, Python, JavaScript, TypeScript, and database development.
+- Interested in thoughtful UI/UX, reliable systems, and practical AI.
 
-I’m a CSE student focused on becoming a strong software engineer with a practical AI/ML foundation.  
-My projects combine **AI, full-stack development, modern interfaces, and problem solving**.
+## Featured projects
 
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<table align="center" width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎵 SAAVI
-**AI-ready Music Experience**
+### [Crest](https://github.com/saatwiksharma07/Crest)
+**A desktop companion for Windows and macOS**
 
-A modern music platform concept focused on personalized discovery, playlists, local music, artist libraries, collaborative playlists, and a premium interactive UI.
+A compact desktop island for now-playing controls, system information, quick notes, and screenshot clips. Built with Tauri 2, Rust, React, and TypeScript.
 
-**Focus:** Product Engineering · UI/UX · Music Systems
-
-<code>JavaScript</code> <code>React</code> <code>Vite</code>
+**Stack:** Rust · Tauri · React · TypeScript
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 AI Resume Analyzer
-**AI-powered career assistant**
+### [DreamFrame](https://github.com/saatwiksharma07/dream-frame)
+**Cinematic AI image-generation experience**
 
-Analyzes resumes, extracts structured information, evaluates ATS readiness, and helps users improve their career profile.
+An experimental Next.js product interface exploring prompt-to-image workflows, scroll-driven storytelling, canvas sequences, and immersive visual design. The current repository is primarily a frontend experience.
 
-**Focus:** AI Products · Resume Intelligence · SaaS
-
-<code>JavaScript</code> <code>PDF.js</code> <code>Supabase</code> <code>Vercel</code>
+**Stack:** Next.js · React · TypeScript · Tailwind CSS
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 LLM-from-Scratch
-**Learning how language models work**
+### [Timetable Conflict Detector](https://github.com/saatwiksharma07/TimeTable_Conflict_Detector)
+**Timetable planning and clash detection**
 
-A hands-on exploration of the foundations behind LLMs, from Python and data processing to neural-network and transformer concepts.
+A timetable workspace that detects teacher, room, and class-section conflicts. Includes a Java backend with MySQL/JDBC and a browser-based preview mode.
 
-**Focus:** AI/ML · Deep Learning · LLM Engineering
-
-<code>Python</code> <code>PyTorch</code>
+**Stack:** Java · MySQL · JDBC · HTML · CSS · JavaScript
 
 </td>
 <td width="50%" valign="top">
 
-### 🎞️ DreamFrame
-**Creative web experience**
+### [Java Practice](https://github.com/saatwiksharma07/java)
+**Learning through implementation**
 
-A cinematic interactive web project exploring visual storytelling, animation, and modern product interfaces.
+A collection of Java exercises and experiments as I strengthen programming fundamentals and problem-solving skills.
 
-**Focus:** Frontend · Interaction Design · Creative Development
-
-<code>JavaScript</code> <code>React</code> <code>TypeScript</code>
+**Stack:** Java
 
 </td>
 </tr>
 </table>
 
----
+## Technologies
 
 <div align="center">
 
-## 🧰 Tech Stack
+**Languages**
 
-### Languages
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css" alt="Java, Python, JavaScript, TypeScript, HTML and CSS" />
 
-### Development
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,git,github,vscode" alt="Development tools" />
+**Frameworks and tools**
 
-### AI / Data
-<img src="https://skillicons.dev/icons?i=pytorch" alt="AI tools" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tauri,rust,git,github,vscode" alt="React, Next.js, Node.js, Tauri, Rust, Git, GitHub and VS Code" />
 
-<br><br>
+**AI and data**
 
-**Also working with:** PDF.js • Pandas • SQL • Supabase • Vercel
+<img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" />
 
 </div>
 
----
+Also exploring: SQL · MySQL · Pandas · PDF.js · Supabase · Vercel · LLM fundamentals
 
-## 🎯 Current Focus
+## Current learning
 
-- 🧠 Building a stronger foundation in **AI/ML and LLM engineering**
-- 💻 Improving **Java, DSA, Python, JavaScript and full-stack development**
-- 🚀 Turning projects into **real, usable products**
-- 🎨 Designing cleaner and more interactive **UI/UX**
-- 🧩 Learning how to build systems that are not just demos, but maintainable software
+- Strengthening data structures, algorithms, and core computer science.
+- Learning how neural networks and LLMs work under the hood.
+- Building dependable full-stack and desktop applications.
+- Improving testing, security, documentation, and deployment practices.
 
----
-
-## 📌 What I'm Building Toward
-
-### **AI Engineer × Full-Stack Product Builder**
-
-I want to work at the intersection of:
-
-**Artificial Intelligence + Software Engineering + Product Design**
-
-The goal is simple:
-
-> **Learn deeply. Build consistently. Ship useful things.**
-
----
+## GitHub at a glance
 
 <div align="center">
 
-## 📊 GitHub Activity
-
-<img src="./assets/github-stats.svg?v=20261006" height="170" alt="GitHub statistics" />
-<img src="./assets/top-languages.svg?v=20261006" height="170" alt="Top languages" />
-
-<br><br>
-
-**AI × Engineering × Design**
+<img src="./assets/github-stats.svg" height="170" alt="Live GitHub profile statistics" />
+<img src="./assets/top-languages.svg" height="170" alt="Top programming languages across public repositories" />
 
 </div>
 
+_These cards are refreshed automatically by GitHub Actions from the public GitHub API._
+
 ---
 
 <div align="center">
 
-### Thanks for visiting 👋
+**Build • Learn • Improve • Ship**
 
-If you find something interesting here, feel free to explore the repositories.
-
-**Keep building. 🚀**
+Thanks for stopping by. Feel free to explore my repositories!
 
 </div>
