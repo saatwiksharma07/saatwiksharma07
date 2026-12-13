@@ -1,17 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Top Languages">
-<rect width="495" height="195" rx="14" fill="#0d1117" stroke="#30363d"/>
-<text x="26" y="35" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="19" font-weight="700">Top Languages</text>
-<rect x="26.0" y="55" width="217.0" height="9" fill="#58a6ff"/>
-<rect x="243.0" y="55" width="56.9" height="9" fill="#3fb950"/>
-<rect x="299.9" y="55" width="42.1" height="9" fill="#d2a8ff"/>
-<rect x="342.0" y="55" width="37.6" height="9" fill="#f0883e"/>
-<rect x="379.6" y="55" width="32.8" height="9" fill="#f778ba"/>
-<rect x="412.4" y="55" width="31.4" height="9" fill="#79c0ff"/>
-<circle cx="31" cy="80" r="4" fill="#58a6ff"/><text x="44" y="84" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="11">HTML</text><text x="465" y="84" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="11">49.0%</text>
-<circle cx="31" cy="95" r="4" fill="#3fb950"/><text x="44" y="99" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="11">CSS</text><text x="465" y="99" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="11">12.8%</text>
-<circle cx="31" cy="110" r="4" fill="#d2a8ff"/><text x="44" y="114" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="11">Java</text><text x="465" y="114" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="11">9.5%</text>
-<circle cx="31" cy="125" r="4" fill="#f0883e"/><text x="44" y="129" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="11">TypeScript</text><text x="465" y="129" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="11">8.5%</text>
-<circle cx="31" cy="140" r="4" fill="#f778ba"/><text x="44" y="144" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="11">JavaScript</text><text x="465" y="144" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="11">7.4%</text>
-<circle cx="31" cy="155" r="4" fill="#79c0ff"/><text x="44" y="159" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="11">TeX</text><text x="465" y="159" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="11">7.1%</text>
-<text x="26" y="180" fill="#8b949e" font-family="Arial,sans-serif" font-size="10">Aggregated byte counts across public, non-fork repositories</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Top programming languages for saatwiksharma07">
+<rect width="495" height="195" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="34" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="20" font-weight="700">Top Languages</text>
+<text x="28" y="56" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="13">JavaScript</text><text x="360" y="56" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">33.8%</text><text x="28" y="78" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="13">HTML</text><text x="360" y="78" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">33.6%</text><text x="28" y="100" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="13">CSS</text><text x="360" y="100" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">11.0%</text><text x="28" y="122" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="13">Java</text><text x="360" y="122" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">6.2%</text><text x="28" y="144" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="13">TypeScript</text><text x="360" y="144" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">5.5%</text><text x="28" y="166" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="13">TeX</text><text x="360" y="166" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">4.6%</text>
 </svg>
