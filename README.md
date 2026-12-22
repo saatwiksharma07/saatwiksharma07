@@ -6,7 +6,7 @@
 
 ### Computer Science Student · Software Developer · AI/ML Explorer
 
-I build practical software—from cross-platform desktop tools and full-stack applications to AI-assisted products and creative web experiences.
+I build practical software—from Windows desktop utilities and full-stack applications to AI-assisted products and creative web experiences.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saatwiksharma07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saatwik-sharma-3039723a/)
@@ -18,10 +18,10 @@ I build practical software—from cross-platform desktop tools and full-stack ap
 
 ## About me
 
-I'm a Computer Science student who enjoys taking an idea from an early prototype to a useful application. My interests sit around **software engineering, AI/ML, developer tools, and product-focused development**.
+I'm a Computer Science student who enjoys taking an idea from an early prototype to a useful application. My interests sit around **software engineering, AI/ML, desktop experiences, and product-focused development**.
 
-- Building with **Java, Python, JavaScript, TypeScript, and Rust**.
-- Creating web and desktop experiences with **React, Next.js, and Tauri**.
+- Building with **C#, Java, Python, JavaScript, TypeScript, and Rust**.
+- Creating Windows desktop and web experiences with **.NET, WPF, React, Next.js, and Tauri**.
 - Working with databases, APIs, authentication, and deployment.
 - Exploring machine learning and the fundamentals behind large language models.
 - Continuously improving code quality, testing, security, and documentation.
@@ -34,13 +34,15 @@ A selection of public projects. Each description reflects what is currently in t
 <tr>
 <td width="50%" valign="top">
 
-### [Crest](https://github.com/saatwiksharma07/Crest)
+### [NOTCHBOOK](https://github.com/saatwiksharma07/NOTCHBOOK)
 
-**A desktop island for everyday interactions**
+**A feature-rich notch for Windows**
 
-A Tauri desktop companion that brings now-playing controls, system information, a local scratchpad, screenshot clips, and a customizable glass interface into a compact desktop overlay.
+A desktop overlay that expands into pages for music and synced lyrics, notifications, AI-agent activity, files, clipboard, widgets, quick settings, screen capture, and a phone remote. Includes optional taskbar, Alt+Tab, and live-wallpaper experiences.
 
-**Built with:** Rust · Tauri 2 · React · TypeScript
+**Built with:** C# · .NET 10 · WPF · Windows APIs
+
+[Download the Windows installer](https://github.com/saatwiksharma07/NOTCHBOOK/releases/latest/download/NOTCHBOOK-Setup.exe)
 
 </td>
 <td width="50%" valign="top">
@@ -83,8 +85,9 @@ An experimental frontend focused on visual storytelling, scroll-driven sequences
 </tr>
 </table>
 
-### More experiments
+### More projects
 
+- [Crest](https://github.com/saatwiksharma07/Crest) — a Tauri desktop companion with now-playing controls, system information, screenshot clips, a scratchpad, and a customizable glass interface.
 - [Heart Forming](https://github.com/saatwiksharma07/HEART-FORMING) — a mathematical heart animation made with Python Turtle and recreated for browsers with HTML Canvas and JavaScript.
 - [Java](https://github.com/saatwiksharma07/java) · [HTML and CSS](https://github.com/saatwiksharma07/HTML-AND-CSS) · [JavaScript practice](https://github.com/saatwiksharma07/JAVASCRITP) — learning exercises and smaller experiments.
 
@@ -94,11 +97,11 @@ An experimental frontend focused on visual storytelling, scroll-driven sequences
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css,rust,go" alt="Java, Python, JavaScript, TypeScript, HTML, CSS, Rust and Go" />
+<img src="https://skillicons.dev/icons?i=cs,java,python,js,ts,html,css,rust,go" alt="C sharp, Java, Python, JavaScript, TypeScript, HTML, CSS, Rust and Go" />
 
 **Frameworks, databases, and tools**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tauri,mysql,supabase,git,github,vscode,vercel" alt="React, Next.js, Node.js, Tauri, MySQL, Supabase, Git, GitHub, VS Code and Vercel" />
+<img src="https://skillicons.dev/icons?i=dotnet,react,nextjs,nodejs,tauri,mysql,supabase,git,github,vscode,vercel" alt=".NET, React, Next.js, Node.js, Tauri, MySQL, Supabase, Git, GitHub, VS Code and Vercel" />
 
 **AI and data**
 
@@ -106,13 +109,13 @@ An experimental frontend focused on visual storytelling, scroll-driven sequences
 
 </div>
 
-Also working with: PDF.js · REST APIs · SQL · Pandas · Playwright · Vite
+Also working with: WPF · Windows APIs · PDF.js · REST APIs · SQL · Pandas · Playwright · Vite
 
 ## What I'm learning
 
 - Strengthening data structures, algorithms, and core computer science.
 - Understanding neural networks and large language models from the fundamentals.
-- Designing reliable full-stack and cross-platform desktop applications.
+- Designing reliable Windows desktop, full-stack, and cross-platform applications.
 - Practising database design, API development, testing, and application security.
 
 ## GitHub at a glance
